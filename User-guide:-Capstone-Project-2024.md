@@ -3,7 +3,7 @@ WebSVF 2024 allows users to enter their C code and analyse it using SVF tools.
 
 # Compile Options
 Users can select compile options to run. These compile option flags will be added when compiling the code using clang.
-
+![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/compileOptions.png)
 # Selecting executable options
 Users can select SVF executables to run their C code on.
 
