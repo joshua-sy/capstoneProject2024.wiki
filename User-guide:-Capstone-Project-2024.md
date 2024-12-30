@@ -14,15 +14,16 @@ All graphs produced by the executables will show under the graphs section. Users
 ## Node background colours
 Nodes in the graph will have a background colour if they have a corresponding line of code in the code editor. The background colour of the line of code and the corresponding node will be the same to help users identify correlations. 
 ![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/nodeCodeHighlight.png)
+
 ## Clicking on nodes
 When user clicks on a node and the node has a corresponding line of code, it will set the line of code into view and set the text of the line of code to a red colour.
-![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/nodeSelectedThroughCode.png)
+![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/codeSelectedThroughNode.png)
 ## Reset Zoom
 Users can click on the reset zoom button to set the zoom and view back to default settings.
+![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/resetZoom.png)
 
 ## Freely zoom and move
 Users can freely move and zoom along the graph viewer.
-![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/resetZoom.png)
 # Terminal Output
 ## Display terminal output of executables
 The terminal output section display terminal out from all the executables
@@ -38,9 +39,12 @@ The code editor is a monacco code editor which is the same editor used in Visual
 
 ## Background colour line of code 
 If a line of code has a corresponding node in the current selected graph, the line of code will have the same background colour as the corresponding node.
+![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/nodeCodeHighlight.png)
+
 
 ## Clicking on line of code graph interaction
 When user clicks on line of code and line of code has a corresponding node on graph, it will change the text colour of the corresponding node on the graph to red. 
+![](https://github.com/joshua-sy/capstoneProject2024/blob/main/wikiImages/nodeSelectedThroughCode.png)
 
 ## Display error messages and warning messages
 If there are any error messages or warning messages from clang or the executables, it will display it on the corresponding line of code in the code editor. Users can identify these errors and warnings on the code editor by looking for red underlines to the the line of code similar to Visual studio code. 
