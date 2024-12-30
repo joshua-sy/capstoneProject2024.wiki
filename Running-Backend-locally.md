@@ -3,7 +3,7 @@ You will need dotnet 8 to run the backend.
 # Requirements to run the backend locally
 Dotnet 8
 
-SVF with release build under api folder. To download SVF, refer to the following guide https://github.com/svf-tools/SVF/wiki/Setup-Guide#getting-started and we recommend building SVF with cmake
+SVF with release build. After cloning SVF and running the build command, place the SVF folder under the API folder. To setup and run the build SVF, refer to the following setup guide https://github.com/svf-tools/SVF/wiki/Setup-Guide#getting-started and we recommend building SVF with cmake
 
 # Downloading dotnet 8 on Linux
 Note: the following commands assumes that you are running the backend in a ubuntu environment.
