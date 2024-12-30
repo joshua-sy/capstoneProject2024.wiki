@@ -1,4 +1,4 @@
-1. Create an account using fly.io. Note, you may need to enter credit card details to use fly.io as it is a pay as you go service. However at the time of writing this, if the bill is less than $5, fly.io will waive it. 
+1. Create an account using fly.io. Note, you may need to enter credit card details to use fly.io as it is a pay as you go service. However at the time of writing this, if the bill is less than $5, fly.io will waive it. https://community.fly.io/t/free-tier-is-dead/20651/6 
 
 2. Install fly.io command line flyctl. Setup guide can be found here: https://fly.io/docs/flyctl/install/
 
